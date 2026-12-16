@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaLayer – Support</title>
+<style>
+  :root { --blau: #2E4468; --text: #1D1D1B; --muted: #55554F; --bg: #FBFAF7; --line: #E3E1DA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--blau); color: #fff; padding: 28px 20px; }
+  header .wrap { display: flex; align-items: center; gap: 16px; }
+  header svg { flex: none; border-radius: 14px; }
+  header h1 { margin: 0; font-size: 26px; line-height: 1.2; }
+  header p { margin: 4px 0 0; opacity: .85; font-size: 15px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  main { padding: 24px 20px 48px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; color: var(--blau); }
+  a { color: var(--blau); }
+  .kontakt { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .kontakt a.knopf { display: inline-block; margin-top: 8px; background: var(--blau); color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 10px; font-weight: 600; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 2px; }
+  nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <svg viewBox="0 0 1024 1024" width="56" height="56" aria-hidden="true"><rect width="1024" height="1024" fill="#2E4468"/><circle cx="236" cy="300" r="74" fill="#F4C95D"/><path d="M0 760 L210 540 L330 650 L520 430 L760 700 L870 600 L1024 720 L1024 1024 L0 1024 Z" fill="#1F2F4A"/><path d="M0 860 L180 760 L400 850 L640 740 L1024 880 L1024 1024 L0 1024 Z" fill="#162238"/><rect x="452" y="120" width="452" height="472" rx="60" fill="#0F1A2C" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="6"/><rect x="492" y="160" width="372" height="196" rx="30" fill="#3B4D6B"/><circle cx="678" cy="258" r="50" fill="#FF7A45" fill-opacity="0.3"/><circle cx="678" cy="258" r="24" fill="#FF7A45" stroke="#FFFFFF" stroke-width="9"/><rect x="492" y="392" width="300" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.95"/><rect x="492" y="452" width="220" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.6"/><rect x="492" y="520" width="372" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.45"/></svg>
+    <div>
+      <h1>MetaLayer</h1>
+      <p>Ort, Karte und Kameradaten im Foto – Support &amp; Kontakt</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p>MetaLayer blendet in deine Fotos eine halbtransparente Box mit Karte, Adresse, Aufnahmedatum und Kameradaten ein – Brennweite, Blende, Belichtungszeit, ISO sowie Kamera und Objektiv. Das Ergebnis sicherst du als neue Kopie in deiner Mediathek oder teilst es direkt. Dein Original bleibt unverändert.</p>
+
+  <h2>Kontakt</h2>
+  <div class="kontakt">
+    Fragen, Fehler oder Ideen? Am schnellsten geht es direkt in der App über <strong>Einstellungen → Fehler, Wünsche &amp; Feedback</strong>. Meine Antwort findest du dann unter <strong>Einstellungen → Meine Meldungen</strong>.<br>
+    Oder per E-Mail:<br>
+    <a class="knopf" href="mailto:jan.juergens09121985@icloud.com?subject=MetaLayer%20Support">jan.juergens09121985@icloud.com</a>
+  </div>
+
+  <h2>Häufige Fragen</h2>
+
+  <details>
+    <summary>Wie findet MetaLayer die Position der Box?</summary>
+    <p>Die App prüft die vier Bildecken und wählt die ruhigste – also die mit den wenigsten Kanten und der gleichmäßigsten Helligkeit. Der Farbton der Box kommt aus genau dieser Stelle. Du kannst jederzeit eine andere Ecke wählen: antippen, die Box ziehen oder unter „Position“.</p>
+  </details>
+
+  <details>
+    <summary>Warum sehe ich keine Karte?</summary>
+    <p>Das Foto enthält keine Ortsdaten. Das passiert zum Beispiel bei Bildschirmfotos, bei Bildern aus Messengern oder wenn die Kamera keinen Standort speichert. Gib im Bereich „Ort“ eine Adresse oder einen Ort ein, etwa „Brandenburger Tor, Berlin“ – dann erscheinen Karte und Pin.</p>
+  </details>
+
+  <details>
+    <summary>Was macht der Datenschutz-Modus?</summary>
+    <p>Die Box zeigt nur den Stadtteil statt der genauen Adresse, und der Pin liegt ungefähr (auf etwa einen Kilometer gerundet). Außerdem werden die Ortsdaten aus der gesicherten oder geteilten Kopie entfernt.</p>
+  </details>
+
+  <details>
+    <summary>Wird mein Original verändert?</summary>
+    <p>Nein. MetaLayer sichert immer eine neue Kopie in deiner Mediathek oder teilt das Ergebnis direkt. Das Original bleibt, wie es ist. Die Kopie erhält das Aufnahmedatum des Originals und steht in der Mediathek deshalb direkt daneben.</p>
+  </details>
+
+  <details>
+    <summary>Welche Kameradaten werden angezeigt?</summary>
+    <p>Brennweite (wenn vorhanden als Kleinbild-Äquivalent), Blende, Belichtungszeit, ISO sowie Kamera und Objektiv – sofern sie im Foto gespeichert sind. Fehlt etwas, wird es einfach weggelassen. Über den Schalter „Kameradaten“ blendest du sie ganz aus.</p>
+  </details>
+
+  <details>
+    <summary>Warum fragt die App nach Zugriff auf meine Mediathek?</summary>
+    <p>Nur zum <em>Hinzufügen</em> der fertigen Kopie. Zum Auswählen der Fotos braucht MetaLayer keine Erlaubnis: Du wählst sie in Apples Fotoauswahl, und die App sieht nur die Fotos, die du dort antippst.</p>
+  </details>
+
+  <details>
+    <summary>Werden meine Fotos irgendwohin geschickt?</summary>
+    <p>Nein. Fotos und Bildanalyse bleiben auf deinem iPhone. Für Adresse und Karte fragt die App die Kartendienste von Apple mit den Koordinaten des Fotos bzw. der eingegebenen Adresse an. Nur wenn du einer Meldung selbst ein Bild anhängst, wird dieses Bild mitgeschickt – ohne Ortsdaten. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  </details>
+
+  <details>
+    <summary>Was kostet die App?</summary>
+    <p>Nichts. MetaLayer ist kostenlos, ohne Werbung, ohne Abo und ohne In-App-Käufe.</p>
+  </details>
+
+  <nav>
+    <a href="datenschutz.html">Datenschutzerklärung</a> · Karten und Adressen: Apple Karten
+  </nav>
+</main>
+</body>
+</html>
